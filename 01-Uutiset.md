@@ -1,1 +1,38 @@
-Tänne muodostuu uuutiswiki...
+# Uutissivustot ja uutiset
+## Projektityö
+- Tehdään projektiryhmissä uutissivusto, joka koostuu
+    - valokuvista,
+    - kuvitusvideosta,
+    - puheesta / äänitiedostoista,
+    - faktalaatikoista,
+    - animaatioista,
+    - kartoista,
+    - grafiikasta,
+    - kuvioista,
+    - kaavioista,
+    - diagrammeista ja
+    - tietokilpailuista.
+
+- Kyseessä on siis hypertekstijärjestelmä, jossa on minimissään
+    - **etusivu** ja
+    - **yksi hypertekstisivu ryhmän jäsentä kohti**.
+
++ **Lisäksi** voi olla sääsivu, sarjakuvasivu, urheilusivu jne. 
+
+- Uutisia voi jaotella metatagien avulla esim.
+    - Kotimaa,
+    - Ulkomaat,
+    - Politiikka,
+    - Tiede,
+    - Kulttuuri,
+    - Talous, jne.
+- Uutissivustolle tulisi suunnitella **logo ja värimaailma**: käyttäkää apuna [Adobe Color CC](https://color.adobe.com/fi/create/color-wheel/):ia.
+- Voitte käyttää **Bootstrap-pohjaa** halutessanne tai tehdä uuden oman.
+- Muistakaa aikarajoitteet!
+- Aiheiden tulee olla uutisellisia ja faktaperustaisia sekä liittyä Norssiin ja koulumaailmaan.
+- Ryhmät valitsevat keskuudestaan **projektinjohtajan**.
+- **Projektinjohtaja** huolehtii, että projekti valmistuu **tämän viikon toisen kaksoistunnin puoliväliin (siis torstaiksi 29.3. klo 10) mennessä**.
+
+## Tiistain 27.3. tunti
+- Jakaannutaan kolmeen 3, 3 ja 4 hengen ryhmään.
+- Kokoonnutaan ryhmittäin yhden työpöytäryhmittymän ääreen.
