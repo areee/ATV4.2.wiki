@@ -1,1 +1,1 @@
-Tervetuloa ATV4.2-wikiin!
+Tervetuloa ATV4.2-wikiin! Valitse etsimäsi wiki-sivu viereisestä navigaatiosta.
