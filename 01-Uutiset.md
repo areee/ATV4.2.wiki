@@ -13,7 +13,7 @@
     - diagrammeista ja
     - tietokilpailuista.
 
-- Kyseessä on siis hypertekstijärjestelmä, tässä tapauksessa uutissivusto, jossa on minimissään:
+- Kyseessä on siis hypertekstijärjestelmä, tässä tapauksessa **uutissivusto**, jossa on minimissään:
     - **etusivu** ja
     - **yksi uutisen sisältävä hypertekstisivu ryhmän jokaista jäsentä kohti**.
 
