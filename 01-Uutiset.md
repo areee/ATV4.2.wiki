@@ -29,7 +29,7 @@
 - Uutissivustolle tulisi suunnitella **logo ja värimaailma**: käyttäkää apuna [Adobe Color CC](https://color.adobe.com/fi/create/color-wheel/):ia.
 - Voitte käyttää **Bootstrap-pohjaa** halutessanne tai tehdä uuden oman.
 - Muistakaa aikarajoitteet!
-- Aiheiden tulee olla uutisellisia ja faktaperustaisia sekä liittyä Norssiin ja koulumaailmaan.
+- Aiheiden tulee olla **uutisellisia ja faktaperustaisia** sekä **liittyä Norssiin ja koulumaailmaan**.
 - Ryhmät valitsevat keskuudestaan **projektinjohtajan**.
 - **Projektinjohtaja** huolehtii, että projekti valmistuu **tämän viikon toisen kaksoistunnin puoliväliin (siis torstaiksi 29.3. klo 10) mennessä**.
 
