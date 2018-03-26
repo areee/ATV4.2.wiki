@@ -1,6 +1,6 @@
 # Uutissivustot ja uutiset
 ## Projektityö
-- Tehdään projektiryhmissä uutissivusto, joka koostuu 4-5 seuraavasta elementistä:
+- Tehdään projektiryhmissä uutissivusto, joka koostuu **4-5 seuraavasta elementistä**:
     - valokuvista,
     - kuvitusvideosta,
     - puheesta / äänitiedostoista,
