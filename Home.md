@@ -1,1 +1,1 @@
-Welcome to the ATV4.2 wiki!
+Tervetuloa ATV4.2-wikiin!
