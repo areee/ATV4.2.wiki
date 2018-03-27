@@ -36,3 +36,11 @@
 ## Tiistain 27.3. tunti
 - Jakaannutaan kolmeen 3, 3 ja 4 hengen ryhmään.
 - Kokoonnutaan ryhmittäin yhden työpöytäryhmittymän ääreen.
+
+### Projektisuunnitelma
+- Roolit: projektipäällikkö, muut jäsenet
+- Kalusto
+- Aikataulu "karkea"
+- Aihe
+- Sisällön miettiminen
+- Mitä kuvaa juttuun tarvitaan?
