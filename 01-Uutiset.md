@@ -45,7 +45,7 @@
 - Sisällön miettiminen
 - Mitä kuvaa juttuun tarvitaan?
 
-## Verkkosivun rakenne
+## Verkkosivun esimerkkirakenne
 ![HTML-sivun rakenne](https://github.com/areee/ATV4.2/blob/master/html-sivun_rakenne.jpg)
 
 ## Keskiviikon 28.3. tunti
