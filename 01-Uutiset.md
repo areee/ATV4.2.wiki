@@ -44,3 +44,12 @@
 - Aihe
 - Sisällön miettiminen
 - Mitä kuvaa juttuun tarvitaan?
+
+## Verkkosivun rakenne
+![HTML-sivun rakenne](https://github.com/areee/ATV4.2/blob/master/html-sivun_rakenne.jpg)
+
+## Keskiviikon 28.3. tunti
+### Mitä tämän päivän tunnin jälkeen tulisi olla valmiina?
+- Jompikumpi näistä:
+     - Ohjelmointi: sivustorakenne, pohja uutissivuille TAI
+     - Koulu- / Norssi-aiheisia uutisjuttuja yksi per oppilas + logo
