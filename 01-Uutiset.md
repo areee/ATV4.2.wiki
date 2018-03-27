@@ -51,5 +51,5 @@
 ## Keskiviikon 28.3. tunti
 ### Mitä tämän päivän tunnin jälkeen tulisi olla valmiina?
 - Jompikumpi näistä:
-     - Ohjelmointi: sivustorakenne, pohja uutissivuille TAI
+     - Ohjelmointi: sivustorakenne, pohja uutissivuille **TAI**
      - Koulu- / Norssi-aiheisia uutisjuttuja yksi per oppilas + logo
