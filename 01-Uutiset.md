@@ -58,3 +58,8 @@
 - Sivuston olisi jo hyvä alkaa näyttämään lopulliselta.
 - **Klo 10.25 alkaa töiden palautus.**
      - Jokainen palauttaa työnsä N-levyn palautuskansioon (pöytäryhmän värin mukaan).
+
+***
+
+## Linkkejä
+- [Mallisivusto](https://areee.github.io/ATV4.2/)
