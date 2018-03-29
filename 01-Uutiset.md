@@ -53,3 +53,8 @@
 - Jompikumpi näistä:
      - Ohjelmointi: sivustorakenne, pohja uutissivuille **TAI**
      - Koulu- / Norssi-aiheisia uutisjuttuja yksi per oppilas + logo
+
+## Torstain 29.3. tunti
+- Sivuston olisi jo hyvä alkaa näyttämään lopulliselta.
+- **Klo 10.25 alkaa töiden palautus.**
+     - Jokainen palauttaa työnsä N-levyn palautuskansioon (pöytäryhmän värin mukaan)
