@@ -64,3 +64,4 @@
 ## Linkkejä
 - [Mallisivusto](https://areee.github.io/ATV4.2/)
 - [Bootstrap 4 Tutorial / W3Schools](https://www.w3schools.com/bootstrap4/default.asp)
+- [HTML Formatter / Freeformatter.com](https://freeformatter.com/html-formatter.html)
